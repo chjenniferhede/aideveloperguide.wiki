@@ -86,11 +86,11 @@ Each entry has this shape:
 }
 ```
 
-`KeywordsIndexPage.tsx` reads the file directly and renders the list. To add, edit, or remove a term, edit `keywords.json` — no code changes needed.
+`KeywordsIndexPage.tsx` reads the file directly and renders the list. To add, edit, or remove a term, edit `keywords.json` 
 
-The page shows the count of terms and today's date automatically, so the header stays current without any manual updates.
+The page shows the count of terms and today's date automatically.
 
-**Future improvement:** The reason to keep it json is for simplicity, feel free to make it into a different format when some dynamic is implemented. 
+**Future improvement:** This is essentially a stub for something more dynamic, the idea is to auto-fetch hot AI keywords and explain them to students. 
 
 ---
 
