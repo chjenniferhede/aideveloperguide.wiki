@@ -2,7 +2,7 @@
 
 A guide for JHU CS undergraduates to build GenAI skills and earn cloud certifications.
 
-Built with **React + Vite + MDX**. All content lives in Markdown files — no CMS required.
+Built with **React + Vite + MDX**. All content lives in Markdown files.
 
 ---
 
@@ -11,8 +11,8 @@ Built with **React + Vite + MDX**. All content lives in Markdown files — no CM
 | Page | What it covers |
 |------|----------------|
 | [Getting Started](Getting-Started) | Run locally, build, deploy |
-| [Architecture](Architecture) | How routing and content work |
-| [Adding a Topic](Adding-a-Topic) | Step-by-step: add a new learning path |
+| [Architecture](Architecture) | Routing and content |
+| [Adding a Topic](Adding-a-Topic) | How to add a new learning path |
 
 ## Live site
 
