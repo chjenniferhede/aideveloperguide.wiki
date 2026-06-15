@@ -73,7 +73,7 @@ This is configured in `src/data/topic-config.ts` under the `claude-code` entry:
 
 ## Keywords page
 
-The Keywords page (`/keywords`) is **hardcoded** — terms and definitions live in a single JSON file at `src/content/other/keywords.json`. There is no CMS or dynamic source.
+The Keywords page (`/keywords`) is **hardcoded** — terms and definitions live in a single JSON file at `src/content/other/keywords.json`. There is no dynamic source.
 
 Each entry has this shape:
 
@@ -90,7 +90,7 @@ Each entry has this shape:
 
 The page shows the count of terms and today's date automatically, so the header stays current without any manual updates.
 
-**Future improvement:** if the list grows large or multiple people need to contribute terms without touching JSON, this could be migrated to an MDX file with a table, or a simple headless CMS. For now, JSON is sufficient.
+**Future improvement:** The reason to keep it json is for simplicity, feel free to make it into a different format when some dynamic is implemented. 
 
 ---
 
