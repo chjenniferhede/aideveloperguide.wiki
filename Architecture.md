@@ -71,6 +71,29 @@ This is configured in `src/data/topic-config.ts` under the `claude-code` entry:
 }
 ```
 
+## Keywords page
+
+The Keywords page (`/keywords`) is **hardcoded** — terms and definitions live in a single JSON file at `src/content/other/keywords.json`. There is no CMS or dynamic source.
+
+Each entry has this shape:
+
+```json
+{
+  "term": "RAG",
+  "fullName": "Retrieval-Augmented Generation",
+  "explanation": "...",
+  "origin": "..."
+}
+```
+
+`KeywordsIndexPage.tsx` reads the file directly and renders the list. To add, edit, or remove a term, edit `keywords.json` — no code changes needed.
+
+The page shows the count of terms and today's date automatically, so the header stays current without any manual updates.
+
+**Future improvement:** if the list grows large or multiple people need to contribute terms without touching JSON, this could be migrated to an MDX file with a table, or a simple headless CMS. For now, JSON is sufficient.
+
+---
+
 ## How vendor config is shared
 
 `src/data/topic-config.ts` is the single source of truth for each vendor's display name and colors. `StepPageLayout`, `VendorLanding`, and `NavigationLayout` all import from it — there are no duplicate color definitions.

@@ -11,8 +11,9 @@ Built with **React + Vite + MDX**. All content lives in Markdown files — no CM
 | Page | What it covers |
 |------|----------------|
 | [Getting Started](Getting-Started) | Run locally, build, deploy |
-| [Architecture](Architecture) | How routing and content work |
+| [Architecture](Architecture) | How routing, content, and the keywords page work |
 | [Adding a Topic](Adding-a-Topic) | Step-by-step: add a new learning path |
+| [Workflows](Workflows) | GitHub Actions: deploy and link checker |
 
 ## Live site
 
