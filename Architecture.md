@@ -52,9 +52,9 @@ For index pages (`/:vendor`), the MDX file is self-contained — it imports and 
 
 For step/resource pages, `TopicPage` wraps the MDX in `StepPageLayout` which provides the breadcrumb, card shell, and side nav arrows.
 
-## Special cases
+## Shared content
 
-### `claude-code/step-1`
+A example is `claude-code/step-1`. This LLM basic page is designed to be the step 1 for all coding tools. 
 
 This step uses shared content from `src/content/other/llm-basics.mdx` instead of a file in the `claude-code/` folder, and renders in slate (gray) instead of purple to signal it's a prerequisite rather than a numbered step.
 
