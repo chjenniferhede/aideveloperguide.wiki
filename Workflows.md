@@ -12,6 +12,10 @@ Triggers on every push to `main`. Runs `npm run build` and deploys the `dist/` o
 
 ## Check Links (`check-links.yml`)
 
+### Prereqs
+1. Enable Github issues in Github repo settings
+2. Create a broken-links label
+
 Runs every **Sunday at midnight UTC** (or manually from the Actions tab) to scan every `.mdx` file in `src/content/` for broken external URLs.
 
 ### What it does
