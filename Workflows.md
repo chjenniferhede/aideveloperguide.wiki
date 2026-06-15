@@ -27,7 +27,7 @@ When the workflow fails, go to the **Issues** tab and open the auto-created issu
 
 There is no automated fix — you have to check each link manually.
 
-### Why there's no good automated fix
+### Sadly there is no automatic fix for now (maybe a small, local llm can help)
 
 Most content sites (Google, AWS, Microsoft Learn, YouTube, LinkedIn) actively block scrapers and automated HTTP clients, even when you send a realistic browser `User-Agent`. A URL that returns 403 in the workflow might be perfectly valid in a real browser. This means:
 
